@@ -25,8 +25,7 @@ const MEMBERS_DATA = {
     cv: 'assets/cv/cv-yael-martinez.pdf',
     channels: [
       { label: 'yaelmrtz001@outlook.com', href: 'mailto:yaelmrtz001@outlook.com', external: false },
-      { label: 'GitHub (@excashh)', href: 'https://github.com/excashh', external: true },
-      { label: 'Tel. 462 266 7058', href: null, external: false }
+      { label: 'GitHub (@excashh)', href: 'https://github.com/excashh', external: true }
     ],
     skills: [
       { category: 'Lenguajes y Web', items: ['JavaScript', 'HTML5', 'CSS3', 'React (en consolidación)', 'Node.js / Express'] },
@@ -71,8 +70,7 @@ const MEMBERS_DATA = {
     avatar: 'assets/img/avatar-juan-pablo.svg',
     cv: 'assets/cv/cv-juan-pablo-montalvo.pdf',
     channels: [
-      { label: 'GitHub (@montabyte-boop)', href: 'https://github.com/montabyte-boop', external: true },
-      { label: 'Tel. 462 268 0837', href: null, external: false }
+      { label: 'GitHub (@montabyte-boop)', href: 'https://github.com/montabyte-boop', external: true }
     ],
     skills: [
       { category: 'Redes y Soporte TI', items: ['Direccionamiento IPv4 / IPv6', 'Routers y Switches', 'Cisco Packet Tracer', 'Mantenimiento de PCs'] },
@@ -157,8 +155,7 @@ const MEMBERS_DATA = {
     cv: 'assets/cv/cv-angel-uriel-valadez.pdf',
     channels: [
       { label: 'angelvaladez2307@gmail.com', href: 'mailto:angelvaladez2307@gmail.com', external: false },
-      { label: 'LinkedIn (/in/valadezangel)', href: 'https://linkedin.com/in/valadezangel', external: true },
-      { label: 'Tel. 462 287 9154', href: null, external: false }
+      { label: 'LinkedIn (/in/valadezangel)', href: 'https://linkedin.com/in/valadezangel', external: true }
     ],
     skills: [
       { category: 'Desarrollo Web y Programación', items: ['Python (básico-intermedio)', 'HTML5', 'CSS3', 'JavaScript', 'Anime.js', 'Google Model Viewer'] },
@@ -203,8 +200,7 @@ const MEMBERS_DATA = {
     avatar: 'assets/img/avatar-luis-fernando.svg',
     cv: 'assets/cv/cv-luis-fernando-santos.pdf',
     channels: [
-      { label: 'santosguerrerol58@gmail.com', href: 'mailto:santosguerrerol58@gmail.com', external: false },
-      { label: 'Tel. 462 245 9340', href: null, external: false }
+      { label: 'santosguerrerol58@gmail.com', href: 'mailto:santosguerrerol58@gmail.com', external: false }
     ],
     skills: [
       { category: 'Redes y Servidores', items: ['Windows Server 2022', 'Active Directory (AD DS)', 'DNS, GPO, CA/HTTPS', 'Cisco Packet Tracer', 'Ubuntu Server', 'VirtualBox'] },

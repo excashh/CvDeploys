@@ -13,10 +13,10 @@
   --bg-card-hover: #151925;
   --bg-elevated: #171c28;
 
-  /* Texto de alto contraste (WCAG AA/AAA) */
+  /* Texto de alto contraste (WCAG AA/AAA >= 6:1) */
   --text-primary: #f8fafc;
-  --text-secondary: #94a3b8;
-  --text-muted: #64748b;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
 
   /* Acentos ejecutivos y tecnológicos */
   --accent: #38bdf8;
