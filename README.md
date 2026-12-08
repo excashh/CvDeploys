@@ -18,12 +18,10 @@ Diseñado como carta de presentación para reclutadores, residencias profesional
 
 ## Características Principales
 
-- **Hero Section editorial**: Presentación del proyecto, enlaces directos a cada integrante y panel de resumen técnico.
-- **Directorio de 5 CV**: Tarjetas profesionales con avatar, especialidad, biografía, tecnologías dominadas, descarga directa de **CV real en PDF**, GitHub, LinkedIn y correo electrónico.
-- **Catálogo de Proyectos (15 proyectos)**: 3 proyectos por integrante con filtro interactivo por estudiante y modal nativo (`<dialog>`) con ficha técnica completa (*Arquitectura*, *Tecnologías*, *Problemas resueltos* y *Resultados obtenidos*).
-- **Tecnologías y Habilidades**: Organizadas en 5 categorías (*Lenguajes*, *Desarrollo Web*, *Bases de Datos*, *Herramientas*, *Hardware / IoT*) con tarjetas e iconos SVG, sin barras de porcentaje.
-- **Formación Académica**: Línea de tiempo (*timeline*) con formación universitaria en el ITESI, certificaciones verificadas (Cisco, Google Cloud, TOEIC Bridge), eventos tecnológicos (Verano Delfín, TrackTalent JAPAMI, Feria de Mecatrónica) y proyectos institucionales.
-- **Formulario de Contacto accesible**: Validación en JavaScript Vanilla (campos vacíos, formato de correo, longitud mínima, enfoque automático al primer error y anuncios con `aria-live`).
+- **Portada editorial simplificada**: Presentación concisa del equipo con acceso directo a los 5 perfiles.
+- **Vista individual compartible por integrante (`#integrante=<id>`)**: Cada estudiante cuenta con su propia vista con URL compartible (`#integrante=yael`, `#integrante=juan-pablo`, `#integrante=emmanuel`, `#integrante=angel`, `#integrante=luis-fernando`), separando su presentación, sus 3 proyectos con contribución específica, sus habilidades propias, su formación/certificaciones y descarga de **CV real en PDF**.
+- **Catálogo de Proyectos (15 proyectos) con enlaces verificados**: Filtro por integrante, modal nativo (`<dialog>`) con ficha técnica y botones **Repositorio** / **Demo en vivo** únicamente cuando existen URLs reales (`AutoPro` y `Legends of Pop`).
+- **Contacto directo y honesto**: Correos y canales verificados de cada integrante, más formulario accesible que valida los campos y abre el cliente de correo (`mailto:`) con el mensaje prellenado sin simular envíos inexistentes.
 - **Accesibilidad (WCAG)**: HTML5 semántico (`header`, `nav`, `main`, `section`, `article`, `footer`), enlace de salto (*skip link*), atributos `alt`, contraste elevado y navegación completa por teclado.
 
 ---

@@ -363,10 +363,115 @@ a:hover {
   border-bottom: 1px solid var(--border-subtle);
 }
 
-.hero-layout {
-  display: grid;
-  gap: 3rem;
+.hero-single {
+  max-width: 78ch;
+}
+
+/* ==========================================================================
+   VISTA INDIVIDUAL POR INTEGRANTE (#integrante=<id>)
+   ========================================================================== */
+.profile-view[hidden] {
+  display: none;
+}
+
+.profile-topbar {
+  display: flex;
+  flex-wrap: wrap;
   align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.profile-share-group {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.copy-status {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--success);
+}
+
+.profile-hero {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+  padding-bottom: 3rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.profile-avatar {
+  width: 140px;
+  height: 140px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-strong);
+  object-fit: cover;
+}
+
+.profile-title {
+  margin: 0 0 0.4rem;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4.5vw, 3rem);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+}
+
+.profile-degree {
+  margin: 0 0 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.profile-bio {
+  margin: 0 0 1.5rem;
+  max-width: 65ch;
+  color: var(--text-secondary);
+  font-size: 1.02rem;
+}
+
+.profile-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+
+.profile-channels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+}
+
+.profile-section {
+  padding-top: 3.25rem;
+}
+
+.profile-section-title {
+  margin: 0 0 1.75rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2.5vw, 1.75rem);
+  letter-spacing: -0.02em;
+  display: flex;
+  align-items: baseline;
+  gap: 0.65rem;
+}
+
+.project-contribution {
+  margin: 0;
+  padding: 0.65rem 0.85rem;
+  border-left: 2px solid var(--accent);
+  background-color: rgba(56, 189, 248, 0.05);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  font-size: 0.85rem;
+  color: var(--text-primary);
 }
 
 .hero-eyebrow {
@@ -976,6 +1081,7 @@ a:hover {
 }
 
 .form-group input,
+.form-group select,
 .form-group textarea {
   font: inherit;
   font-size: max(1rem, 1em);
@@ -986,6 +1092,12 @@ a:hover {
   background-color: var(--bg-primary);
   color: var(--text-primary);
   transition: border-color var(--transition-fast);
+}
+
+.form-disclaimer {
+  margin: 0 0 1.25rem;
+  font-size: 0.84rem;
+  color: var(--text-muted);
 }
 
 .form-group textarea {
@@ -1175,9 +1287,9 @@ dialog::backdrop {
     gap: 0.35rem;
   }
 
-  .hero-layout {
-    grid-template-columns: 1.35fr 0.9fr;
-    gap: 3.5rem;
+  .profile-hero {
+    grid-template-columns: auto 1fr;
+    gap: 2.5rem;
   }
 
   .members-grid {
