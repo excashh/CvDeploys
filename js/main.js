@@ -2,7 +2,7 @@
  * Portafolio Profesional U3 — Lógica principal en JavaScript Vanilla
  * Incluye:
  *  1. Datos verificados por integrante (habilidades, formación y canales propios)
- *  2. Catálogo de 15 proyectos con contribución individual y enlaces reales
+ *  2. Catálogo de 17 proyectos con contribución individual y enlaces reales
  *  3. Enrutamiento por hash (#integrante=<id>) para vista individual compartible
  *  4. Filtro de proyectos y modal nativo <dialog>
  *  5. Formulario de contacto honesto mediante mailto:
@@ -231,7 +231,7 @@ const MEMBERS_DATA = {
 };
 
 /* ==========================================================================
-   2. CATÁLOGO DE 15 PROYECTOS (CON CONTRIBUCIÓN Y ENLACES VERIFICADOS)
+   2. CATÁLOGO DE 17 PROYECTOS (CON CONTRIBUCIÓN Y ENLACES VERIFICADOS)
    ========================================================================== */
 const PROJECTS_DATA = [
   {
@@ -250,6 +250,40 @@ const PROJECTS_DATA = [
     results: 'Flujo integral Cliente-Servidor con validación estricta de formularios y persistencia transaccional.',
     repoUrl: 'https://github.com/excashh/gestion-automotriz-',
     demoUrl: 'https://autopro-sistema.bauhaus.workers.dev/'
+  },
+  {
+    id: 'bauhaus',
+    member: 'yael',
+    author: 'Yael Isaí Martínez Piñera',
+    featured: true,
+    image: 'assets/img/project-bauhaus.svg',
+    alt: 'Experiencia web editorial BAUHAUS con composición geométrica en CSS puro',
+    title: 'BAUHAUS — Forma, función, futuro',
+    summary: 'Diseño Editorial Interactivo / Frontend Vanilla. Experiencia web editorial e interactiva inspirada en la escuela Bauhaus (Weimar, 1919–1933), diseñada sin frameworks para priorizar rendimiento, retículas geométricas en CSS puro y coreografías de scroll.',
+    contribution: 'Diseño e implementación integral sin frameworks con HTML5 semántico, CSS3 (Custom Properties y arte geométrico puro) y JavaScript Vanilla, cuidando la accesibilidad (skip-link, atributos ARIA, navegación por teclado) y el despliegue de activos estáticos en Cloudflare Workers.',
+    architecture: 'Frontend Vanilla desplegado en Cloudflare Workers (activos estáticos). Integra composición geométrica 100% CSS en el hero, coreografías de scroll con IntersectionObserver API y Anime.js (3.2.2), carga de imágenes con fallback local y resolución dinámica vía Wikipedia API. Sistema visual con paleta primaria Bauhaus (#e53b26, #ffd51e, #1555d1, #111, #f5f1e8) y tipografías Archivo (variable) y Space Grotesk.',
+    technologies: ['HTML5 Semántico', 'CSS3 (Custom Properties)', 'JavaScript Vanilla', 'Anime.js 3.2.2', 'IntersectionObserver API', 'Wikipedia API', 'Cloudflare Workers'],
+    problems: 'Lograr una narrativa editorial interactiva con retículas geométricas, animaciones sincronizadas al scroll y resolución dinámica de imágenes sin depender de frameworks ni imágenes pesadas en el hero.',
+    results: 'Experiencia desplegada en Cloudflare Workers con carrusel de figuras clave (03 PERSONAS), galería filtrable por autor (Gropius, Kandinsky, Klee, Moholy-Nagy, Breuer) con modal visor de obras (04 OBRAS) y línea de tiempo vertical sincronizada con el scroll (05 TIEMPO).',
+    repoUrl: null,
+    demoUrl: 'https://pagina-movartistico.bauhaus.workers.dev/'
+  },
+  {
+    id: 'wrc-velocity',
+    member: 'yael',
+    author: 'Yael Isaí Martínez Piñera',
+    featured: true,
+    image: 'assets/img/project-wrc-velocity.svg',
+    alt: 'Aplicación web interactiva WRC Velocity 2026 con visor 3D y visualización de datos',
+    title: 'WRC Velocity — World Rally Championship 2026',
+    summary: 'Aplicación Web Interactiva (SPA) / Visualización 3D y Datos sobre la temporada 2026 del World Rally Championship, que combina diseño deportivo de alto contraste, navegación multipágina, visualización de datos y modelos 3D interactivos en tiempo real.',
+    contribution: 'Desarrollo completo de la SPA en React (Vite / ES Modules), diseño visual de alto contraste con Tailwind CSS y Framer Motion, integración de visor 3D en Three.js, visualizaciones en D3.js y despliegue en Cloudflare Pages.',
+    architecture: 'SPA en React (Vite / ES Modules) desplegada en Cloudflare Pages con enrutamiento Wouter en 4 vistas (/, /equipos/:slug, /pilotos/:slug, /posiciones). Visor 3D en Three.js (WebGLRenderer, PerspectiveCamera, OrbitControls), gráficos con D3.js, microinteracciones con Framer Motion (MotionConfig), iconos Lucide React y notificaciones Sonner. Sistema visual de alto contraste (#f5f5f2, #171b24, #ef3340, #f1b51c, #1769e0) con tipografías Barlow Condensed y DM Sans y design tokens semánticos en Tailwind CSS.',
+    technologies: ['React (Vite / ES Modules)', 'Wouter', 'Tailwind CSS', 'Three.js', 'D3.js', 'Framer Motion', 'Lucide React', 'Sonner', 'Cloudflare Pages'],
+    problems: 'Integrar en una sola SPA multipágina la inspección 3D en tiempo real de modelos de casco, visualización de datos del campeonato y calendario interactivo con transiciones fluidas y tokens de diseño consistentes.',
+    results: 'Aplicación desplegada en Cloudflare Pages con visor 3D interactivo del casco oficial de cada equipo, especificaciones Rally1 (01 / THE PADDOCK), alineación de pilotos (02 / THE LINE-UP), calendario de 14 países con tacómetro RPM (03 / THE ROUTE) y tabla en vivo de Pilotos y Constructores.',
+    repoUrl: null,
+    demoUrl: 'https://wrc-velocity.pages.dev/'
   },
   {
     id: 'etl-ssis',
@@ -711,7 +745,7 @@ function initMemberRouter() {
       })
     );
 
-    // 3 proyectos propios con su contribución específica
+    // Proyectos propios con su contribución específica
     const memberProjects = PROJECTS_DATA.filter((p) => p.member === memberId);
     document.getElementById('profile-projects-grid').replaceChildren(
       ...memberProjects.map((p) => createProjectCardElement(p, true))
