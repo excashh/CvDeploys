@@ -492,7 +492,6 @@ const PROJECTS_DATA = [
 ];
 
 document.addEventListener('DOMContentLoaded', () => {
-  initExecutiveInteractions();
   initMobileNav();
   renderCatalogProjects('all');
   initProjectFilters();
@@ -500,45 +499,6 @@ document.addEventListener('DOMContentLoaded', () => {
   initMemberRouter();
   initContactForm();
 });
-
-/* ==========================================================================
-   3. MICROINTERACCIONES EJECUTIVAS (SPOTLIGHT + TILT 3D SUTIL)
-   ========================================================================== */
-function initExecutiveInteractions() {
-  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const finePointer = window.matchMedia('(pointer: fine)').matches;
-  if (prefersReduced || !finePointer) return;
-
-  window.addEventListener(
-    'pointermove',
-    (e) => {
-      document.documentElement.style.setProperty('--mouse-x', `${e.clientX}px`);
-      document.documentElement.style.setProperty('--mouse-y', `${e.clientY}px`);
-    },
-    { passive: true }
-  );
-
-  document.addEventListener('pointermove', (e) => {
-    const card = e.target.closest('.project-card');
-    if (!card) return;
-    const rect = card.getBoundingClientRect();
-    const x = (e.clientX - rect.left) / rect.width - 0.5;
-    const y = (e.clientY - rect.top) / rect.height - 0.5;
-    card.style.setProperty('--rx', `${(-y * 3.5).toFixed(2)}deg`);
-    card.style.setProperty('--ry', `${(x * 3.5).toFixed(2)}deg`);
-  });
-
-  document.addEventListener(
-    'pointerleave',
-    (e) => {
-      const card = e.target.closest?.('.project-card');
-      if (!card) return;
-      card.style.setProperty('--rx', '0deg');
-      card.style.setProperty('--ry', '0deg');
-    },
-    true
-  );
-}
 
 /* ==========================================================================
    4. NAVEGACIÓN MÓVIL ACCESIBLE
