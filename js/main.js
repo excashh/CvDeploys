@@ -2,7 +2,7 @@
  * Portafolio Profesional U3 — Lógica principal en JavaScript Vanilla
  * Incluye:
  *  1. Datos verificados por integrante (habilidades, formación y canales propios)
- *  2. Catálogo de 17 proyectos con contribución individual y enlaces reales
+ *  2. Catálogo de 18 proyectos con contribución individual y enlaces reales
  *  3. Enrutamiento por hash (#integrante=<id>) para vista individual compartible
  *  4. Filtro de proyectos y modal nativo <dialog>
  *  5. Formulario de contacto honesto mediante mailto:
@@ -28,7 +28,7 @@ const MEMBERS_DATA = {
       { label: 'GitHub (@excashh)', href: 'https://github.com/excashh', external: true }
     ],
     skills: [
-      { category: 'Lenguajes y Web', items: ['JavaScript', 'HTML5', 'CSS3', 'React (en consolidación)', 'Node.js / Express'] },
+      { category: 'Lenguajes y Web', items: ['JavaScript', 'PHP', 'HTML5', 'CSS3', 'React (en consolidación)', 'Node.js / Express'] },
       { category: 'Bases de Datos e Integración', items: ['SQL', 'PostgreSQL (3FN)', 'SQL Server', 'MySQL', 'SSIS / Flujos ETL'] },
       { category: 'Sistemas y Herramientas', items: ['Windows Server', 'Active Directory / GPO', 'Ubuntu Server', 'VirtualBox', 'SSH', 'Git & GitHub'] }
     ],
@@ -231,7 +231,7 @@ const MEMBERS_DATA = {
 };
 
 /* ==========================================================================
-   2. CATÁLOGO DE 17 PROYECTOS (CON CONTRIBUCIÓN Y ENLACES VERIFICADOS)
+   2. CATÁLOGO DE 18 PROYECTOS (CON CONTRIBUCIÓN Y ENLACES VERIFICADOS)
    ========================================================================== */
 const PROJECTS_DATA = [
   {
@@ -284,6 +284,23 @@ const PROJECTS_DATA = [
     results: 'Aplicación desplegada en Cloudflare Pages con visor 3D interactivo del casco oficial de cada equipo, especificaciones Rally1 (01 / THE PADDOCK), alineación de pilotos (02 / THE LINE-UP), calendario de 14 países con tacómetro RPM (03 / THE ROUTE) y tabla en vivo de Pilotos y Constructores.',
     repoUrl: null,
     demoUrl: 'https://wrc-velocity.pages.dev/'
+  },
+  {
+    id: 'escuelatest',
+    member: 'yael',
+    author: 'Yael Isaí Martínez Piñera',
+    featured: true,
+    image: 'assets/img/project-escuelatest.svg',
+    alt: 'Sistema de Gestión Escolar EscuelaTest con dashboards por rol y gráficas académicas',
+    title: 'EscuelaTest — Sistema de Gestión Escolar',
+    summary: 'Plataforma web integral en PHP y MySQL/MariaDB con control de acceso por roles (Administrador, Maestro y Alumno) para gestionar carreras, grupos, materias, inscripciones, calificaciones parciales y riesgo académico.',
+    contribution: 'Participó en equipo de 6 integrantes en el desarrollo modular del sistema, validaciones frontend/backend, prevención de duplicados en base de datos, control de sesiones, respaldos SQL y pruebas de seguridad (ataque y defensa).',
+    architecture: 'Arquitectura modular en PHP (admin/, maestro/, alumno/, auth/, config/, includes/) sobre MySQL/MariaDB con tablas relacionales (usuarios, materias, calificaciones, grupos, carreras, inscripciones) y restricciones UNIQUE. Frontend responsivo con HTML5, CSS3, JavaScript, Bootstrap, Chartist y notificaciones Toastr; seguridad con prepared statements (bind_param()), htmlspecialchars(), bloqueo de IPs, límite de intentos de login y bitácora de sesiones.',
+    technologies: ['PHP', 'MySQL / MariaDB', 'HTML5', 'CSS3', 'JavaScript', 'Bootstrap', 'Chartist', 'Toastr'],
+    problems: 'Duplicidad de registros (correos, materias y dobles calificaciones), captura fuera de rango (0–10), falta de trazabilidad de sesiones y vulnerabilidades detectadas en pruebas de ataque y defensa.',
+    results: 'Sistema desplegado en producción con recuperación del 100 % de la información académica mediante respaldos SQL, cálculo automático de promedio final (P1+P2+P3)/3, alertas de riesgo académico (< 6) y reportes exportables.',
+    repoUrl: null,
+    demoUrl: 'https://minimalcodetest.com/deisi/escuela/escuelaTest/auth/login.php'
   },
   {
     id: 'etl-ssis',
