@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300" role="img" aria-label="SSIS // ETL MULTIDESTINO">
+  <defs>
+    <pattern id="g-project-etl-ssis.svg" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="480" height="300" fill="#08090d"/>
+  <rect width="480" height="300" fill="url(#g-project-etl-ssis.svg)"/>
+  
+        <rect x="44" y="96" width="90" height="104" rx="6" fill="#0d0f15" stroke="#818cf8" stroke-width="1.5"/>
+        <ellipse cx="89" cy="116" rx="26" ry="8" fill="none" stroke="#818cf8" stroke-width="1.5"/>
+        <path d="M63 116v48c0 5 12 8 26 8s26-3 26-8v-48" fill="none" stroke="#818cf8" stroke-width="1.5"/>
+        <path d="M138 148h52m-9-7l9 7-9 7" fill="none" stroke="#e2e8f0" stroke-width="1.5"/>
+        <polygon points="228,108 268,148 228,188 188,148" fill="#141824" stroke="#38bdf8" stroke-width="1.5"/>
+        <text x="228" y="152" text-anchor="middle" font-family="monospace" font-size="10" fill="#38bdf8">SPLIT</text>
+        <path d="M268 148h54m-54 0l54-52m-54 52l54 52" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1.5"/>
+        <rect x="326" y="76" width="106" height="38" rx="4" fill="#0d0f15" stroke="#38bdf8" stroke-opacity="0.75"/>
+        <rect x="326" y="129" width="106" height="38" rx="4" fill="#0d0f15" stroke="#818cf8" stroke-opacity="0.75"/>
+        <rect x="326" y="182" width="106" height="38" rx="4" fill="#0d0f15" stroke="#2dd4bf" stroke-opacity="0.75"/>
+        <text x="379" y="99" text-anchor="middle" font-family="monospace" font-size="10" fill="#e2e8f0">SQL SERVER</text>
+        <text x="379" y="152" text-anchor="middle" font-family="monospace" font-size="10" fill="#e2e8f0">MYSQL</text>
+        <text x="379" y="205" text-anchor="middle" font-family="monospace" font-size="10" fill="#e2e8f0">EXCEL</text>
+        
+  <text x="24" y="280" font-family="monospace" font-size="11" fill="#818cf8" letter-spacing="2">SSIS // ETL MULTIDESTINO</text>
+</svg>

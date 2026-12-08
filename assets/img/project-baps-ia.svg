@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300" role="img" aria-label="RASPBERRY PI // CAMARA IA">
+  <defs>
+    <pattern id="g-project-baps-ia.svg" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="480" height="300" fill="#08090d"/>
+  <rect width="480" height="300" fill="url(#g-project-baps-ia.svg)"/>
+  
+        <rect x="86" y="64" width="212" height="156" rx="8" fill="#0d0f15" stroke="#ffffff" stroke-opacity="0.2" stroke-width="1.5"/>
+        <path d="M112 92h22v22M272 92h-22v22M112 192h22v-22M272 192h-22v-22" fill="none" stroke="#a78bfa" stroke-width="2"/>
+        <circle cx="192" cy="142" r="28" fill="#a78bfa" fill-opacity="0.18" stroke="#a78bfa" stroke-width="1.5"/>
+        <circle cx="192" cy="142" r="8" fill="#38bdf8"/>
+        <rect x="322" y="84" width="96" height="116" rx="6" fill="#10131c" stroke="#2dd4bf" stroke-opacity="0.65"/>
+        <text x="370" y="128" text-anchor="middle" font-family="monospace" font-size="10" fill="#2dd4bf">GESTOS</text>
+        <text x="370" y="150" text-anchor="middle" font-family="monospace" font-size="10" fill="#e2e8f0">SALTAR</text>
+        <text x="370" y="170" text-anchor="middle" font-family="monospace" font-size="10" fill="#e2e8f0">CURSOR</text>
+        
+  <text x="24" y="280" font-family="monospace" font-size="11" fill="#a78bfa" letter-spacing="2">RASPBERRY PI // CAMARA IA</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300" role="img" aria-label="TRACKTALENT // JAPAMI 3RO">
+  <defs>
+    <pattern id="g-project-hydrohero-ui.svg" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="480" height="300" fill="#08090d"/>
+  <rect width="480" height="300" fill="url(#g-project-hydrohero-ui.svg)"/>
+  
+        <rect x="78" y="64" width="224" height="162" rx="8" fill="#0d0f15" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.5"/>
+        <rect x="128" y="92" width="124" height="28" rx="4" fill="#38bdf8" fill-opacity="0.22" stroke="#38bdf8"/>
+        <text x="190" y="110" text-anchor="middle" font-family="monospace" font-size="11" fill="#f8fafc">JUGAR</text>
+        <rect x="128" y="132" width="124" height="28" rx="4" fill="#141824" stroke="#ffffff" stroke-opacity="0.16"/>
+        <text x="190" y="150" text-anchor="middle" font-family="monospace" font-size="11" fill="#94a3b8">TUTORIAL</text>
+        <rect x="128" y="172" width="124" height="28" rx="4" fill="#141824" stroke="#ffffff" stroke-opacity="0.16"/>
+        <text x="190" y="190" text-anchor="middle" font-family="monospace" font-size="11" fill="#94a3b8">SALIR</text>
+        <circle cx="366" cy="144" r="42" fill="#10131c" stroke="#f59e0b" stroke-width="1.5"/>
+        <text x="366" y="148" text-anchor="middle" font-family="monospace" font-size="12" fill="#f59e0b">3.º LUGAR</text>
+        
+  <text x="24" y="280" font-family="monospace" font-size="11" fill="#38bdf8" letter-spacing="2">TRACKTALENT // JAPAMI 3RO</text>
+</svg>

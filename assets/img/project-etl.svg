@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300" role="img" aria-label="DATA // ETL PIPELINE">
+  <defs>
+    <pattern id="grid-project-etl.svg" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="480" height="300" fill="#08090d"/>
+  <rect width="480" height="300" fill="url(#grid-project-etl.svg)"/>
+  <rect x="56" y="96" width="94" height="104" rx="6" fill="#0d0f15" stroke="#818cf8" stroke-opacity="0.7" stroke-width="1.5"/><ellipse cx="103" cy="118" rx="28" ry="9" fill="none" stroke="#818cf8" stroke-width="1.5"/><path d="M75 118v50c0 5 12 9 28 9s28-4 28-9v-50" fill="none" stroke="#818cf8" stroke-width="1.5"/><path d="M154 148h58m-10-8l10 8-10 8" fill="none" stroke="#e2e8f0" stroke-width="1.5"/><rect x="216" y="114" width="58" height="68" rx="6" fill="#141824" stroke="#ffffff" stroke-opacity="0.2"/><path d="M278 148h52m-10-8l10 8-10 8" fill="none" stroke="#e2e8f0" stroke-width="1.5"/><rect x="334" y="76" width="88" height="40" rx="4" fill="#0d0f15" stroke="#38bdf8" stroke-opacity="0.7"/><rect x="334" y="128" width="88" height="40" rx="4" fill="#0d0f15" stroke="#818cf8" stroke-opacity="0.7"/><rect x="334" y="180" width="88" height="40" rx="4" fill="#0d0f15" stroke="#2dd4bf" stroke-opacity="0.7"/>
+  <text x="24" y="280" font-family="monospace" font-size="11" fill="#818cf8" letter-spacing="2">DATA // ETL PIPELINE</text>
+</svg>
